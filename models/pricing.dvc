@@ -1,6 +1,6 @@
 outs:
-- md5: dd9048a1a501179cc133e7ea11bca11e.dir
-  size: 2546
+- md5: 2713ea0711c8d2603dcc02d659b8234b.dir
+  size: 2548
   nfiles: 4
   hash: md5
   path: pricing
